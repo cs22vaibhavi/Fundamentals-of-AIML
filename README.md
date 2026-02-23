@@ -1,0 +1,2 @@
+# Fundamentals-of-AIML
+INDIVIDUAL AND GROUP TASKS
